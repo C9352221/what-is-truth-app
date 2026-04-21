@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light only">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>What is Truth?</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>html,body{background:#faf6ec !important;color:#1c2230 !important;color-scheme:light only;}</style>
+<link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+
+<header class="topbar">
+  <button id="backBtn" class="back-btn" aria-label="Back" hidden>‹</button>
+  <h1 id="topTitle">What is Truth?</h1>
+  <button id="menuBtn" class="menu-btn" aria-label="Menu">☰</button>
+</header>
+
+<main id="app"></main>
+
+<nav id="sideMenu" class="side-menu" aria-hidden="true">
+  <div class="menu-header">
+    <h2>Sections</h2>
+    <button id="closeMenu" aria-label="Close menu">×</button>
+  </div>
+  <div id="menuList"></div>
+</nav>
+<div id="menuOverlay" class="menu-overlay" hidden></div>
+
+<div id="lightbox" class="lightbox" hidden>
+  <button id="lbClose" class="lb-close" aria-label="Close">×</button>
+  <button id="lbPrev" class="lb-nav lb-prev" aria-label="Previous">‹</button>
+  <img id="lbImg" alt="">
+  <button id="lbNext" class="lb-nav lb-next" aria-label="Next">›</button>
+  <div id="lbCounter" class="lb-counter"></div>
+</div>
+
+<script src="image-manifest.js"></script>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
